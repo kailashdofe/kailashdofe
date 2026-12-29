@@ -10,7 +10,7 @@
 .cur{animation:blink 1s steps(1) infinite}
 .lit{animation:lit 6s linear infinite}
 .pkt{opacity:1;animation:loop 6s linear infinite}
-.t1{opacity:.45;animation-delay:.09s}.t2{opacity:.2;animation-delay:.18s}
+.t1{opacity:.45;animation-delay:-5.91s}.t2{opacity:.2;animation-delay:-5.82s}
 }
 </style>
 <rect x="4" y="4" width="872" height="292" rx="18" fill="#07131a" stroke="#14b8a6" stroke-width="4"/>
