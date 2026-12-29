@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 28" width="880" height="28">
+<style>.on,.run{opacity:0}
+@keyframes run{from{transform:translateX(-40px)}to{transform:translateX(920px)}}
+@keyframes on{0%{opacity:0}3%{opacity:1}20%,100%{opacity:0}}
+@media (prefers-reduced-motion:no-preference){.run{opacity:1;animation:run 5s linear infinite}.on{animation:on 5s linear infinite}}</style>
+<path d="M0 14H880" stroke="#14b8a6" stroke-width="2" stroke-dasharray="6 8" opacity=".6"/>
+<g class="run"><path d="M-34 14H0" stroke="#fbbf24" stroke-width="3" stroke-linecap="round" opacity=".5"/><circle cy="14" r="5" fill="#fbbf24"/></g>
+<rect x="170" y="8" width="12" height="12" rx="3" fill="#07131a" stroke="#14b8a6" stroke-width="2"/><rect class="on" style="animation-delay:1.02s" x="170" y="8" width="12" height="12" rx="3" fill="#fbbf24"/>
+<rect x="346" y="8" width="12" height="12" rx="3" fill="#07131a" stroke="#14b8a6" stroke-width="2"/><rect class="on" style="animation-delay:1.94s" x="346" y="8" width="12" height="12" rx="3" fill="#fbbf24"/>
+<rect x="522" y="8" width="12" height="12" rx="3" fill="#07131a" stroke="#14b8a6" stroke-width="2"/><rect class="on" style="animation-delay:2.86s" x="522" y="8" width="12" height="12" rx="3" fill="#fbbf24"/>
+<rect x="698" y="8" width="12" height="12" rx="3" fill="#07131a" stroke="#14b8a6" stroke-width="2"/><rect class="on" style="animation-delay:3.77s" x="698" y="8" width="12" height="12" rx="3" fill="#fbbf24"/>
+</svg>
